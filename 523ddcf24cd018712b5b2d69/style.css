@@ -330,3 +330,6 @@ body.tv .n3est3{font-size:17px}body.tv .n3est3 b{font-size:20px}
 .tbl.cplt td,.tbl.cplt th{padding:4px 5px;font-size:12px}
 .tbl.cplt th{font-size:10.5px}
 @media (max-width:700px){.tbl.cplt td,.tbl.cplt th{font-size:11px;padding:3px 4px}}
+/* People helped (Dec 7 2026) */
+.hseg{flex-wrap:wrap}.card h3 .hseg{margin:0 0 0 auto}
+.hpt .tile .sm a{color:inherit}
