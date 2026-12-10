@@ -333,3 +333,13 @@ body.tv .n3est3{font-size:17px}body.tv .n3est3 b{font-size:20px}
 /* People helped (Dec 7 2026) */
 .hseg{flex-wrap:wrap}.card h3 .hseg{margin:0 0 0 auto}
 .hpt .tile .sm a{color:inherit}
+/* People helped at top + tidy layout (Dec 10 2026, Andrew): 3 tiles fill the row; month-vs-month chart beside its table; notes in 2 columns below. */
+.hpt{grid-template-columns:repeat(3,minmax(0,1fr))}
+.hpt .tile{display:flex;flex-direction:column}
+.hpm .hpmg{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:8px 18px;align-items:start}
+.hpm .hpmc,.hpm .hpmt{min-width:0}
+.hpm .hpmt .scroll{margin-top:0}
+.hpnotes .hpncols{column-count:2;column-gap:28px}
+.hpnotes .hpncols .note{break-inside:avoid}
+@media (max-width:900px){.hpm .hpmg{grid-template-columns:1fr}.hpnotes .hpncols{column-count:1}}
+@media (max-width:600px){.hpt{grid-template-columns:repeat(2,minmax(0,1fr))}.hpt .tile:last-child{grid-column:1 / -1}}
