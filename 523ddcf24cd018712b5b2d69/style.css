@@ -343,3 +343,6 @@ body.tv .n3est3{font-size:17px}body.tv .n3est3 b{font-size:20px}
 .hpnotes .hpncols .note{break-inside:avoid}
 @media (max-width:900px){.hpm .hpmg{grid-template-columns:1fr}.hpnotes .hpncols{column-count:1}}
 @media (max-width:600px){.hpt{grid-template-columns:repeat(2,minmax(0,1fr))}.hpt .tile:last-child{grid-column:1 / -1}}
+/* Families helped month cards (Dec 10 2026, Andrew: add the sales month-card view for families helped, every month). Same .mstrip/.mcard styling as the $ cards. */
+.hpcards h3{margin-bottom:4px}
+.hpcards h3 small{font-weight:400}
