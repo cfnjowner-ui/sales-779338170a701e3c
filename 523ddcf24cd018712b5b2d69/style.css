@@ -346,3 +346,11 @@ body.tv .n3est3{font-size:17px}body.tv .n3est3 b{font-size:20px}
 /* Families helped month cards (Dec 10 2026, Andrew: add the sales month-card view for families helped, every month). Same .mstrip/.mcard styling as the $ cards. */
 .hpcards h3{margin-bottom:4px}
 .hpcards h3 small{font-weight:400}
+
+/* Last year's same month (Dec 19 2026, Andrew): bold orange line + card, current month stays bold black; other months faded in the charts. */
+.mcard.ly{border:2px solid #f26b00;background:#fff7ef}
+.mcard.ly .mt{color:#c24f00}
+.tbl.yoy{margin:0 0 10px;border:1px solid #f4c9a3;background:#fffaf5}
+.tbl.yoy th{background:#fff1e3;font-size:12px}
+.tbl.yoy td:nth-child(3){color:#c24f00;font-weight:600}
+.legend span[style*="f26b00"] b{color:#c24f00}
